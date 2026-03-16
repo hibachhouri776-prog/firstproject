@@ -1,1 +1,2 @@
-hello 
+hello GitHub
+Mini Project 1
